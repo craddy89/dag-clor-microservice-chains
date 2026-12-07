@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software or benchmark suite, please cite the associated manuscript."
+title: "DAG-CLOR: End-to-End Tail-Latency Budget Decomposition and Closed-Loop Autoscaling for Multi-Tier Containerized Microservice Chains"
+authors:
+  - family-names: Yaksun
+    given-names: Ivan
+    orcid: "https://orcid.org/0009-0008-3487-3367"
+    affiliation: "Interregional Academy of Personnel Management (IAPM), Kyiv, Ukraine"
+license: MIT
+repository-code: "https://github.com/craddy89/dag-clor-microservice-chains"
+year: 2026
