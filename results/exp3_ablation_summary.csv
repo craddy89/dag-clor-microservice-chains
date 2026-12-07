@@ -1,0 +1,5 @@
+variant,cost_mean_usd,p99_mean_ms,p99_std_ms,slo_pass_pct,thr_mean_pct,oom_total
+Full_DAG_CLOR,239.19,186.74,3.83,80.0,0.0,2
+No_ThreadAlign,239.33,184.0,5.52,80.0,1.27,2
+No_QNA_Disp,238.57,186.74,3.83,70.0,0.0,3
+No_BurstGuard,195.19,238.36,31.01,0.0,0.0,317
