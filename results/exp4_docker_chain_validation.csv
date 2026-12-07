@@ -1,0 +1,5 @@
+config,total_vcpu,total_threads,sent,completed,errors,e2e_mean_ms,e2e_p99_ms,chain_throttled_ms,chain_nr_throttled,chain_sum_peak_ram_mb,max_stage_peak_ram_mb
+K8s_HPA_Unaligned,6,36,2122,1973,149,729.65,4112.8,145157.55,350,262.9,105.5
+Autopilot_SW_Chain,8,36,2122,2113,9,290.19,3171.01,35877.93,188,230.4,85.9
+Erms_Piecewise_Chain,8,30,2122,2115,7,252.03,3374.96,23609.76,110,246.7,89.4
+DAG_CLOR_Aligned,8,8,2122,2122,0,170.03,547.24,928.12,99,184.3,65.4
